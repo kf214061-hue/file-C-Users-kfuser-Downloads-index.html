@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>光復高中 Esports Cup 2025 報名</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0a0a0f;color:#e0e0ff;font-family:sans-serif;min-height:100vh}
+  .hero{background:linear-gradient(135deg,#0d0d1a 0%,#0a0a2e 50%,#0d0d1a 100%);padding:60px 24px 40px;text-align:center;border-bottom:1px solid #7c3aed44;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,#7c3aed22 0%,transparent 70%);pointer-events:none}
+  .badge{display:inline-block;background:#7c3aed22;border:1px solid #7c3aed88;color:#a78bfa;font-size:12px;letter-spacing:3px;padding:6px 16px;border-radius:20px;margin-bottom:20px;text-transform:uppercase}
+  .hero h1{font-size:clamp(26px,5.5vw,52px);font-weight:700;line-height:1.1;color:#fff;text-shadow:0 0 40px #7c3aed88}
+  .hero h1 span{color:#a78bfa}
+  .school-tag{display:inline-block;margin-top:10px;font-size:14px;color:#6666cc;letter-spacing:2px}
+  .hero p{color:#8888bb;margin-top:12px;font-size:15px;max-width:520px;margin-inline:auto;line-height:1.6}
+  .stats{display:flex;gap:0;justify-content:center;margin-top:32px;border:1px solid #7c3aed33;border-radius:12px;overflow:hidden;max-width:480px;margin-inline:auto;background:#0d0d2a}
+  .stat{flex:1;padding:16px 8px;text-align:center;border-right:1px solid #7c3aed33}
+  .stat:last-child{border-right:none}
+  .stat-num{font-size:22px;font-weight:700;color:#a78bfa}
+  .stat-lbl{font-size:11px;color:#5555aa;letter-spacing:1px;text-transform:uppercase;margin-top:2px}
+  .section{padding:32px 24px;max-width:700px;margin:0 auto}
+  .section-title{font-size:11px;letter-spacing:3px;color:#7c3aed;text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:8px}
+  .section-title::before{content:'';display:block;width:3px;height:14px;background:#7c3aed;border-radius:2px}
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:32px}
+  .info-card{background:#0d0d2a;border:1px solid #7c3aed33;border-radius:10px;padding:16px;transition:border-color .2s}
+  .info-card:hover{border-color:#7c3aed66}
+  .info-card .icon{font-size:18px;margin-bottom:8px}
+  .info-card .label{font-size:11px;color:#5555aa;letter-spacing:1px;text-transform:uppercase}
+  .info-card .value{font-size:14px;font-weight:600;color:#e0e0ff;margin-top:4px}
+  .prizes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:32px}
+  .prize{border-radius:10px;padding:20px 12px;text-align:center}
+  .prize.gold{background:#1a1500;border:1px solid #f59e0b55}
+  .prize.silver{background:#0f0f1a;border:1px solid #7c3aed44}
+  .prize.bronze{background:#0d0f0a;border:1px solid #05996988}
+  .prize-rank{font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+  .prize.gold .prize-rank{color:#f59e0b}
+  .prize.silver .prize-rank{color:#a78bfa}
+  .prize.bronze .prize-rank{color:#34d399}
+  .prize-amount{font-size:20px;font-weight:700}
+  .prize.gold .prize-amount{color:#fbbf24}
+  .prize.silver .prize-amount{color:#c4b5fd}
+  .prize.bronze .prize-amount{color:#6ee7b7}
+  .prize-label{font-size:11px;color:#555588;margin-top:4px}
+  .timeline{list-style:none;border-left:1px solid #7c3aed44;padding-left:20px;margin-bottom:32px}
+  .timeline li{position:relative;margin-bottom:20px}
+  .timeline li::before{content:'';position:absolute;left:-25px;top:6px;width:8px;height:8px;background:#7c3aed;border-radius:50%;box-shadow:0 0 8px #7c3aed}
+  .tl-date{font-size:11px;color:#7c3aed;letter-spacing:1px}
+  .tl-event{font-size:14px;color:#e0e0ff;margin-top:2px}
+  .divider{border:none;border-top:1px solid #7c3aed22;margin:4px 0 28px}
+  .form-wrap{background:#0d0d2a;border:1px solid #7c3aed33;border-radius:14px;padding:28px}
+  .form-group{margin-bottom:18px}
+  .form-group label{display:block;font-size:11px;letter-spacing:2px;color:#6666aa;text-transform:uppercase;margin-bottom:6px}
+  .form-group input,
+  .form-group select,
+  .form-group textarea{width:100%;background:#070714;border:1px solid #7c3aed33;color:#e0e0ff;border-radius:8px;padding:10px 14px;font-size:14px;font-family:sans-serif;outline:none;transition:border-color .2s;-webkit-appearance:none}
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:#7c3aed}
+  .form-group input::placeholder,.form-group textarea::placeholder{color:#333366}
+  .form-group select{cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%237c3aed' d='M6 8L0 0h12z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+  .form-group select option{background:#0d0d2a;color:#e0e0ff}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .required{color:#f87171;margin-left:2px}
+  .opt-label{color:#5555aa;font-size:10px;margin-left:6px}
+  .submit-btn{width:100%;padding:15px;background:linear-gradient(90deg,#7c3aed,#a855f7);border:none;border-radius:10px;color:#fff;font-size:15px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;margin-top:8px;transition:opacity .2s}
+  .submit-btn:hover{opacity:.85}
+  .submit-btn:disabled{opacity:.5;cursor:not-allowed}
+  .notice{font-size:12px;color:#444488;text-align:center;margin-top:14px;line-height:1.7}
+  .msg-box{display:none;border-radius:10px;padding:24px;text-align:center;margin-top:4px}
+  .msg-box.success{background:#0d2a1a;border:1px solid #05996988;color:#34d399}
+  .msg-box.error{background:#1a0d0d;border:1px solid #ef444488;color:#f87171}
+  .msg-box .msg-icon{font-size:32px;margin-bottom:10px}
+  .msg-box p{font-size:14px;line-height:1.7}
+  .footer{text-align:center;padding:24px;border-top:1px solid #7c3aed22;font-size:12px;color:#444488;margin-top:20px}
+  @media(max-width:480px){.prizes{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">⚡ Open Registration</div>
+  <h1>光復高中<br><span>ESPORTS CUP 2025</span></h1>
+  <div class="school-tag">新竹市立光復高級中學 主辦</div>
+  <p>光復高中年度電競盛典正式開跑！召集全校最強玩家，組隊出戰，爭奪冠軍榮耀！</p>
+  <div class="stats">
+    <div class="stat"><div class="stat-num">$20,000</div><div class="stat-lbl">總獎金</div></div>
+    <div class="stat"><div class="stat-num">64</div><div class="stat-lbl">隊伍上限</div></div>
+    <div class="stat"><div class="stat-num">2</div><div class="stat-lbl">競賽項目</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">賽事資訊</div>
+  <div class="info-grid">
+    <div class="info-card"><div class="icon">📅</div><div class="label">比賽日期</div><div class="value">2025年10月18–19日</div></div>
+    <div class="info-card"><div class="icon">📍</div><div class="label">舉辦地點</div><div class="value">光復高中電腦教室</div></div>
+    <div class="info-card"><div class="icon">🎮</div><div class="label">競賽項目</div><div class="value">League of Legends / Valorant</div></div>
+    <div class="info-card"><div class="icon">🎓</div><div class="label">參賽資格</div><div class="value">光復高中在校學生</div></div>
+    <div class="info-card"><div class="icon">👥</div><div class="label">隊伍人數</div><div class="value">5人制（含1名備選）</div></div>
+    <div class="info-card"><div class="icon">💰</div><div class="label">報名費</div><div class="value">免費報名</div></div>
+  </div>
+
+  <div class="section-title">獎金設置</div>
+  <div class="prizes">
+    <div class="prize gold"><div class="prize-rank">🥇 冠軍</div><div class="prize-amount">$10,000</div><div class="prize-label">+ 冠軍獎盃 + 獎狀</div></div>
+    <div class="prize silver"><div class="prize-rank">🥈 亞軍</div><div class="prize-amount">$6,000</div><div class="prize-label">+ 亞軍獎盃 + 獎狀</div></div>
+    <div class="prize bronze"><div class="prize-rank">🥉 季軍</div><div class="prize-amount">$4,000</div><div class="prize-label">+ 季軍獎盃 + 獎狀</div></div>
+  </div>
+
+  <div class="section-title">重要時程</div>
+  <ul class="timeline">
+    <li><div class="tl-date">2025.09.01</div><div class="tl-event">報名開始</div></li>
+    <li><div class="tl-date">2025.10.05</div><div class="tl-event">報名截止</div></li>
+    <li><div class="tl-date">2025.10.10</div><div class="tl-event">分組抽籤公布</div></li>
+    <li><div class="tl-date">2025.10.18</div><div class="tl-event">資格賽 &amp; 複賽</div></li>
+    <li><div class="tl-date">2025.10.19</div><div class="tl-event">決賽 &amp; 頒獎典禮</div></li>
+  </ul>
+
+  <hr class="divider">
+
+  <div class="section-title">立即報名</div>
+  <div class="form-wrap">
+    <form id="signup-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>隊長姓名 <span class="required">*</span></label>
+          <input type="text" name="隊長姓名" placeholder="請輸入真實姓名" required>
+        </div>
+        <div class="form-group">
+          <label>隊伍名稱 <span class="required">*</span></label>
+          <input type="text" name="隊伍名稱" placeholder="你的隊伍名稱" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>班級 <span class="required">*</span></label>
+          <input type="text" name="班級" placeholder="例：三年五班" required>
+        </div>
+        <div class="form-group">
+          <label>聯絡信箱 <span class="required">*</span></label>
+          <input type="email" name="聯絡信箱" placeholder="your@email.com" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>競賽項目 <span class="required">*</span></label>
+        <select name="競賽項目" required>
+          <option value="" disabled selected>請選擇競賽項目</option>
+          <option value="League of Legends">League of Legends</option>
+          <option value="Valorant">Valorant</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>隊員遊戲 ID（5人，以逗號分隔）<span class="required">*</span></label>
+        <textarea name="隊員遊戲ID" rows="2" placeholder="Player1, Player2, Player3, Player4, Player5" required></textarea>
+      </div>
+      <div class="form-group">
+        <label>備選隊員 ID <span class="opt-label">選填</span></label>
+        <input type="text" name="備選隊員ID" placeholder="備選 Player ID">
+      </div>
+      <div class="form-group">
+        <label>備註 <span class="opt-label">選填</span></label>
+        <textarea name="備註" rows="2" placeholder="其他補充說明"></textarea>
+      </div>
+
+      <!-- Formspree 防垃圾蜜罐 -->
+      <input type="text" name="_gotcha" style="display:none">
+
+      <button type="submit" class="submit-btn" id="submit-btn">⚡ 確認報名</button>
+      <p class="notice">
+        送出後將收到確認信，請確認信箱填寫正確<br>
+        報名截止日：2025年10月5日 · 如有疑問請洽學生活動組
+      </p>
+    </form>
+
+    <div class="msg-box success" id="msg-success">
+      <div class="msg-icon">🎉</div>
+      <p><strong>報名成功！</strong><br>感謝你的報名，確認信已寄至你的信箱<br>請於賽前留意賽程公告，祝你旗開得勝！</p>
+    </div>
+    <div class="msg-box error" id="msg-error">
+      <div class="msg-icon">⚠️</div>
+      <p><strong>送出失敗</strong><br>請確認網路連線後再試一次<br>若持續發生問題，請聯繫學生活動組</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  © 2025 新竹市立光復高級中學 · 光復高中 Esports Cup 2025
+</div>
+
+<script>
+  const form = document.getElementById('signup-form');
+  const btn  = document.getElementById('submit-btn');
+  const ok   = document.getElementById('msg-success');
+  const err  = document.getElementById('msg-error');
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = '送出中...';
+    ok.style.display = 'none';
+    err.style.display = 'none';
+
+    try {
+      const res = await fetch('https://formspree.io/f/xaqlvbyg', {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        form.style.display = 'none';
+        ok.style.display = 'block';
+      } else {
+        throw new Error();
+      }
+    } catch(e) {
+      err.style.display = 'block';
+      btn.disabled = false;
+      btn.textContent = '⚡ 確認報名';
+    }
+  });
+</script>
+</body>
+</html>
